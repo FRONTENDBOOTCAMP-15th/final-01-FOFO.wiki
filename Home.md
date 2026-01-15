@@ -1,0 +1,41 @@
+## 프로젝트 소개
+**FOFO(for four)**
+
+"네 발 달린 우리 아이에게 딱 맞는 걸 찾아드려요"
+
+포포는 반려동물 용품에 특화된 중고거래 서비스입니다. 
+반려인들이 서로 필요한 용품을 나누고, AI 추천으로 반려동물에게 딱 맞는 상품을 쉽게 찾을 수 있도록 돕는 것을 목표로 합니다
+## 프로젝트 구성원
+박지섭
+김채희
+김현수
+이수진
+
+| 역할   | 이름   | GitHub 주소                                     |
+| ------ | ------ | ----------------------------------------------- |
+| PM | 박지섭 | [Jisub24](https://github.com/Jisub24) |
+| PL | 김채희 | [dduwalgi](https://github.com/dduwalgi)           |
+| 디자인,발표 | 김현수 | [git-hyunsoo](https://github.com/git-hyunsoo) |
+| 서기 | 이수진 | [esjsjsj](https://github.com/esjsjsj)       |
+
+
+## Team Rules
+
+### Git & 협업 규칙
+
+#### 커밋 메시지
+
+- `feature:`, `fix:`, `docs:`, `style:`, ...
+  ex ) 이슈 브랜치명 → [feature-이슈번호-기능설명]feature-01-home
+
+## 필수 요구사항
+## 기술 스택
+| 분류 | 툴 |
+| --- | --- |
+| **기술 스택** | <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black"> <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white"><img src="https://img.shields.io/badge/TailwindCSS-06B6D4?logo=tailwindcss&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white"> |
+| **상태관리** | <img src="https://img.shields.io/badge/Zustand-433E38?logo=zustand&logoColor=white"> |
+| **개발 환경** | <img src="https://img.shields.io/badge/VSCode-007ACC?logo=visualstudiocode&logoColor=white"> <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white"> <img src="https://img.shields.io/badge/Bruno-FF5A1F?logo=bruno&logoColor=white"> |
+| **UI/UX** | <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white"> |
+| **커뮤니케이션** | <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"> <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white"> <img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white"> <img src="https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white"> |
+| **배포** | <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white"> |
+
