@@ -10,6 +10,6 @@
 
 ## Ground Rule
 
-- [git commit 규칙]()  
+- [git commit 규칙](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/git-commit-%EA%B7%9C%EC%B9%99)  
 - [git flow branch 전략]() 
 - [코딩 컨벤션]()  
