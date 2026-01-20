@@ -19,16 +19,6 @@
 | 서기 | 이수진 | [esjsjsj](https://github.com/esjsjsj)       |
 
 
-## Team Rules
-
-### Git & 협업 규칙
-
-#### 커밋 메시지
-
-- `feature:`, `fix:`, `docs:`, `style:`, ...
-  ex ) 이슈 브랜치명 → [feature-이슈번호-기능설명]feature-01-home
-
-## 필수 요구사항
 ## 기술 스택
 | 분류 | 툴 |
 | --- | --- |
@@ -38,4 +28,24 @@
 | **UI/UX** | <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white"> |
 | **커뮤니케이션** | <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"> <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white"> <img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white"> <img src="https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white"> |
 | **배포** | <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white"> |
+
+
+## 데일리 스크럼
+### 2026 - 1월
+| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|  |  |  |  | 1 | 2 | 3 |
+| 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+| 11 | 12 | 13 | 14 | 15 | 16 | 17 |
+| 18 | 19 | 20 | 21 | 22 | 23 | 24 |
+| 25 | 26 | 27 | 28 | 29 | 30 | 31 |
+
+### 2026 - 2월
+| 일 | 월 | 화 | 수 | 목 | 금 | 토 |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| 8 | 9 | 10 | 11 | 12 | 13 | 14 |
+| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
+| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
+
 
