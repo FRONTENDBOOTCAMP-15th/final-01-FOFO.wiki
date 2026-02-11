@@ -6,17 +6,12 @@
 포포는 반려동물 용품에 특화된 중고거래 서비스입니다. 
 반려인들이 서로 필요한 용품을 나누고, AI 추천으로 반려동물에게 딱 맞는 상품을 쉽게 찾을 수 있도록 돕는 것을 목표로 합니다
 ## 프로젝트 구성원
-박지섭
-김채희
-김현수
-이수진
 
-| 역할   | 이름   | GitHub 주소                                     |
-| ------ | ------ | ----------------------------------------------- |
-| PM | 박지섭 | [Jisub24](https://github.com/Jisub24) |
-| PL | 김채희 | [dduwalgi](https://github.com/dduwalgi)           |
-| 디자인,발표 | 김현수 | [git-hyunsoo](https://github.com/git-hyunsoo) |
-| 서기 | 이수진 | [esjsjsj](https://github.com/esjsjsj)       |
+| [박지섭](https://github.com/Jisub24) | [김채희](https://github.com/dduwalgi) | [김현수](https://github.com/git-hyunsoo) | [이수진](https://github.com/esjsjsj) |
+|:---:|:---:|:---:|:---:|
+| PM | PL | 발표/디자인 | 서기 |
+| <img src="https://github.com/user-attachments/assets/0a542942-749b-4e12-a1cd-c49b373f5c5c" width="150" height="150"> | <img src="https://github.com/user-attachments/assets/9bcdc23b-ec26-47ff-8cd6-71c9058fde9f" width="150" height="150"> | <img src="https://github.com/user-attachments/assets/1518f4fc-fa62-407b-9ec7-68ef9b625ed8" width="150" height="150"> | <img src="https://github.com/user-attachments/assets/cf91be20-a8fe-4ca4-8a68-b56f37c7f63c" width="150" height="150"> |
+| • AI 검색 페이지<br>• 검색 결과 페이지 | • 상품 목록 페이지<br>• 채팅 페이지<br>• 채팅 목록 페이지<br>• 리뷰 페이지 | • 로그인, 회원가입 페이지<br>• 상품 등록 페이지<br>• 반려동물 정보 페이지<br>• 프로필 수정 페이지 | • 상품 상세 페이지<br>• 마이페이지 |
 
 
 ## 기술 스택
@@ -48,4 +43,7 @@
 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
 | 22 | 23 | 24 | 25 | 26 | 27 | 28 |
 
-
+## 주간 스프린트 회의
+| Week1 | Week2 | Week3 | Week4 | Week5 |
+|:---:|:---:|:---:|:---:|:---:|
+| [1월 14일 ~ 1월 16일]() | [1월 19일 ~ 1월 23일]() | [1월 26일 ~ 1월 30일]() | [2월 2일 ~ 2월 06일]() | [2월 09일 ~ 2월 13일]() 
