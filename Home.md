@@ -1,11 +1,11 @@
 ## 프로젝트 소개
-### **FOFO(for four)**
+### **[FOFO(for four)](https://fofo-forfour.vercel.app/)**
 
 "네 발 달린 우리 아이에게 딱 맞는 걸 찾아드려요"
 
 포포는 반려동물 용품에 특화된 중고거래 서비스입니다. 
 반려인들이 서로 필요한 용품을 나누고, AI 추천으로 반려동물에게 딱 맞는 상품을 쉽게 찾을 수 있도록 돕는 것을 목표로 합니다
-## 프로젝트 구성원
+## Team 주토피아 구성원
 
 | [박지섭](https://github.com/Jisub24) | [김채희](https://github.com/dduwalgi) | [김현수](https://github.com/git-hyunsoo) | [이수진](https://github.com/esjsjsj) |
 |:---:|:---:|:---:|:---:|
@@ -17,12 +17,15 @@
 ## 기술 스택
 | 분류 | 툴 |
 | --- | --- |
-| **기술 스택** | <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> |
-| **상태관리** | <img src="https://img.shields.io/badge/Zustand-433E38?style=flat-square&logo=zustand&logoColor=white"> |
-| **개발 환경** | <img src="https://img.shields.io/badge/VSCode-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"> <img src="https://img.shields.io/badge/Bruno-FF5A1F?style=flat-square&logo=bruno&logoColor=white"> |
-| **UI/UX** | <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"> |
-| **커뮤니케이션** | <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white"> <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white"> |
-| **배포** | <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"> |
+| **기술 스택** | <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"> <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"> |
+| **상태관리** | <img src="https://img.shields.io/badge/Zustand-433E38?style=for-the-badge&logo=zustand&logoColor=white"> |
+| **개발 환경** | <img src="https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"> <img src="https://img.shields.io/badge/Bruno-FF5A1F?style=for-the-badge&logo=bruno&logoColor=white"> |
+| **UI/UX** | <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"> |
+| **커뮤니케이션** | <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"> <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"> |
+| **배포** | <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"> |
+
+## 프로젝트 기간
+2026.01.14 ~ 2026.02.13 (총 31일간)
 
 
 ## 데일리 스크럼
