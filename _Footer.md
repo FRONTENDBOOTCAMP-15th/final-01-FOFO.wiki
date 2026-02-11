@@ -1,3 +1,13 @@
-(주)멋쟁이 사자처럼 프론트엔드 부트캠프 파이널 프로젝트 15기 1조 저장소 입니다.<br/>
-참여인원 : 박지섭 / 김채희 / 김현수 / 이수진<br/>
-Last updated by 김채희 on 2026-02-11
+<div align="center">
+
+<img src="https://img.shields.io/badge/멋쟁이사자처럼-15기 1조-orange?style=flat-square" />
+
+**Frontend Bootcamp Final Project**
+
+박지섭 · 김채희 · 김현수 · 이수진
+
+---
+
+<sub>Last updated by 김채희 · 2026-02-11</sub>
+
+</div>
