@@ -10,19 +10,19 @@
 | [박지섭](https://github.com/Jisub24) | [김채희](https://github.com/dduwalgi) | [김현수](https://github.com/git-hyunsoo) | [이수진](https://github.com/esjsjsj) |
 |:---:|:---:|:---:|:---:|
 | PM | PL | 발표/디자인 | 서기 |
-| <img src="https://github.com/user-attachments/assets/0a542942-749b-4e12-a1cd-c49b373f5c5c" width="150" height="150"> | <img src="https://github.com/user-attachments/assets/9bcdc23b-ec26-47ff-8cd6-71c9058fde9f" width="150" height="150"> | <img src="https://github.com/user-attachments/assets/1518f4fc-fa62-407b-9ec7-68ef9b625ed8" width="150" height="150"> | <img src="https://github.com/user-attachments/assets/cf91be20-a8fe-4ca4-8a68-b56f37c7f63c" width="150" height="150"> |
+| <img src="https://github.com/user-attachments/assets/0a542942-749b-4e12-a1cd-c49b373f5c5c" width="200" height="200"> | <img src="https://github.com/user-attachments/assets/9bcdc23b-ec26-47ff-8cd6-71c9058fde9f" width="200" height="200"> | <img src="https://github.com/user-attachments/assets/1518f4fc-fa62-407b-9ec7-68ef9b625ed8" width="200" height="200"> | <img src="https://github.com/user-attachments/assets/cf91be20-a8fe-4ca4-8a68-b56f37c7f63c" width="200" height="200"> |
 | • AI 검색 페이지<br>• 검색 결과 페이지 | • 상품 목록 페이지<br>• 채팅 페이지<br>• 채팅 목록 페이지<br>• 리뷰 페이지 | • 로그인, 회원가입 페이지<br>• 상품 등록 페이지<br>• 반려동물 정보 페이지<br>• 프로필 수정 페이지 | • 상품 상세 페이지<br>• 마이페이지 |
 
 
 ## 기술 스택
 | 분류 | 툴 |
 | --- | --- |
-| **기술 스택** | <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black"> <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white"><img src="https://img.shields.io/badge/TailwindCSS-06B6D4?logo=tailwindcss&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white"> |
-| **상태관리** | <img src="https://img.shields.io/badge/Zustand-433E38?logo=zustand&logoColor=white"> |
-| **개발 환경** | <img src="https://img.shields.io/badge/VSCode-007ACC?logo=visualstudiocode&logoColor=white"> <img src="https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white"> <img src="https://img.shields.io/badge/Bruno-FF5A1F?logo=bruno&logoColor=white"> |
-| **UI/UX** | <img src="https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white"> |
-| **커뮤니케이션** | <img src="https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white"> <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white"> <img src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white"> <img src="https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white"> |
-| **배포** | <img src="https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white"> |
+| **기술 스택** | <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"> <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"> |
+| **상태관리** | <img src="https://img.shields.io/badge/Zustand-433E38?style=flat-square&logo=zustand&logoColor=white"> |
+| **개발 환경** | <img src="https://img.shields.io/badge/VSCode-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"> <img src="https://img.shields.io/badge/Bruno-FF5A1F?style=flat-square&logo=bruno&logoColor=white"> |
+| **UI/UX** | <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white"> |
+| **커뮤니케이션** | <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white"> <img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white"> |
+| **배포** | <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"> |
 
 
 ## 데일리 스크럼
