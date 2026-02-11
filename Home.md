@@ -36,7 +36,7 @@
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |  |  |  |  | 1 | 2 | 3 |
 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| 11 | 12 | 13 | 14 | [15](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9001%E2%80%9015%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC) | 16 | 17 |
+| 11 | 12 | 13 | 14 | [15](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9001%E2%80%9015%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC) | [16](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9001%E2%80%9016%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC) | 17 |
 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
 | 25 | 26 | 27 | 28 | 29 | 30 | 31 |
 
