@@ -8,6 +8,6 @@
 
 <br/>
 
-<sub>Last updated by 김채희 · 2026-02-11</sub>
+<sub>Last updated by 김채희 · 2026-02-12</sub>
 
 </div>
