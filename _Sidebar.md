@@ -50,5 +50,6 @@
 ## 주간 스프린트 회의
 | Week1 | Week2 | Week3 | Week4 |
 |:---:|:---:|:---:|:---:|
-| [1월 15일 ~ 1월 21일]() | [1월 22일 ~ 1월 28일]() | [1월 29일 ~ 2월 04일]() | [2월 5일 ~ 2월 11일]() 
+| [1월 14일 ~ 1월 20일](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%ED%8F%AC%ED%8A%B8-(Week-1)) | [1월 21일 ~ 1월 27일](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%ED%8F%AC%ED%8A%B8-(Week-2)) | [1월 28일 ~ 2월 05일](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%ED%8F%AC%ED%8A%B8-(Week-3)) | [2월 6일 ~ 2월 12일](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%ED%8F%AC%ED%8A%B8-(Week-4)) 
+
 </details>
