@@ -8,6 +8,8 @@
 사용자 반려동물의 종류, 나이, 취향에 맞춰
 알맞은 상품을 찾아주는 중고거래 서비스입니다.
 
+<br>
+
 ## Team. 주토피아 구성원
 
 | [박지섭](https://github.com/Jisub24) | [김채희](https://github.com/dduwalgi) | [김현수](https://github.com/git-hyunsoo) | [이수진](https://github.com/esjsjsj) |
@@ -16,6 +18,7 @@
 | <img src="https://github.com/user-attachments/assets/0a542942-749b-4e12-a1cd-c49b373f5c5c" width="200" height="200"> | <img src="https://github.com/user-attachments/assets/9bcdc23b-ec26-47ff-8cd6-71c9058fde9f" width="200" height="200"> | <img src="https://github.com/user-attachments/assets/1518f4fc-fa62-407b-9ec7-68ef9b625ed8" width="200" height="200"> | <img src="https://github.com/user-attachments/assets/cf91be20-a8fe-4ca4-8a68-b56f37c7f63c" width="200" height="200"> |
 | • AI 검색 페이지<br>• 검색 결과 페이지 | • 상품 목록 페이지<br>• 채팅 페이지<br>• 채팅 목록 페이지<br>• 리뷰 페이지 | • 로그인, 회원가입 페이지<br>• 상품 등록 페이지<br>• 반려동물 정보 페이지<br>• 프로필 수정 페이지 | • 상품 상세 페이지<br>• 마이페이지 |
 
+<br>
 
 ## 기술 스택
 | 분류 | 툴 |
@@ -27,8 +30,12 @@
 | **커뮤니케이션** | <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"> <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"> <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"> |
 | **배포** | <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"> |
 
+<br>
+
 ## 프로젝트 기간
 2026.01.14 ~ 2026.02.12 (총 30일, 휴강 3일 포함, 실수업일 27일)
+
+<br>
 
 ## 데일리 스크럼
 ### 2026 - 1월
@@ -47,6 +54,8 @@
 | 8 | [9](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9002%E2%80%9009%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC) | [10](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9002%E2%80%9010%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC) | [11](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9002%E2%80%9011%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC) | 12 | 13 | 14 |
 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
 | 22 | 23 | 24 | 25 | 26 | 27 | 28 |
+
+<br>
 
 ## 주간 스프린트 회의
 | Week1 | Week2 | Week3 | Week4 |
