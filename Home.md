@@ -7,7 +7,7 @@
 포포는 반려동물 용품에 특화된 중고거래 서비스입니다.
 반려인들이 서로 필요한 용품을 쉽게 나누고, 환경까지 생각하며 합리적인 소비를 할 수 있도록 돕습니다. 
 
-## Team 주토피아 구성원
+## Team. 주토피아 구성원
 
 | [박지섭](https://github.com/Jisub24) | [김채희](https://github.com/dduwalgi) | [김현수](https://github.com/git-hyunsoo) | [이수진](https://github.com/esjsjsj) |
 |:---:|:---:|:---:|:---:|
