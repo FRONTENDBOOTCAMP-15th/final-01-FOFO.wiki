@@ -42,3 +42,12 @@
 | [9](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9002%E2%80%9009%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC) | [10](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9002%E2%80%9010%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC) | [11](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9002%E2%80%9011%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC) | 12 | 13 |
 | 16 | 17 | 18 | 19 | 20 |
 | 23 | 24 | 25 | 26 | 27 |
+
+<details>
+<summary>주간 스프린트 회의</summary>
+
+## 주간 스프린트 회의
+| Week1 | Week2 | Week3 | Week4 |
+|:---:|:---:|:---:|:---:|
+| [1월 15일 ~ 1월 21일]() | [1월 22일 ~ 1월 28일]() | [1월 29일 ~ 2월 04일]() | [2월 5일 ~ 2월 11일]() 
+</details>
