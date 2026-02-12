@@ -9,6 +9,9 @@
 - [발표자료]()
 
 ## 👤 테스트 정보
+<details>
+<summary>테스트 정보</summary>
+
 - 사용자 ID
 ```
 sujin@fofo.com
@@ -20,7 +23,7 @@ cat2@market.com
 ```
 11111111
 ```
-
+</details>
 
 ## 🛠️ 개발환경 및 협업환경
 
