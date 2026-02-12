@@ -1,15 +1,14 @@
 # [Home](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki)
 
 
-## [배포 주소](https://fofo-forfour.vercel.app/)
+## 프로젝트 정보
+- [배포 주소](https://fofo-forfour.vercel.app/)
 
-## [기획서]()
+- [요구사항 정의서]()
 
-## [요구사항 정의서]()
+- [기능 명세서]()
 
-## [기능 명세서]()
-
-
+- [발표자료]()
 
 
 
@@ -22,8 +21,10 @@
 - [폴더 구조]()  
 
 
-## 데일리 스크럼
+## 회의록
 
+<details>
+<summary>데일리 스크럼</summary>
 2026 - 1월
 
 | 월 | 화 | 수 | 목 | 금 |
@@ -42,6 +43,7 @@
 | [9](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9002%E2%80%9009%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC) | [10](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9002%E2%80%9010%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC) | [11](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9002%E2%80%9011%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC) | 12 | 13 |
 | 16 | 17 | 18 | 19 | 20 |
 | 23 | 24 | 25 | 26 | 27 |
+</details>
 
 <details>
 <summary>주간 스프린트 회의</summary>
