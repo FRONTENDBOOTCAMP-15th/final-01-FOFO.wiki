@@ -27,7 +27,7 @@
 | **배포** | <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"> |
 
 ## 프로젝트 기간
-2026.01.14 ~ 2026.02.13 (총 31일간)
+2026.01.14 ~ 2026.02.12 (총 30일간)
 
 ## 데일리 스크럼
 ### 2026 - 1월
