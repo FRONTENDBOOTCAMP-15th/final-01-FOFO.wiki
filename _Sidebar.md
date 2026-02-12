@@ -3,7 +3,7 @@
 
 ## 📌 프로젝트 정보
 - [배포 주소](https://fofo-forfour.vercel.app/)
-- [요구사항 정의서]()
+- [요구사항 정의서](https://docs.google.com/spreadsheets/d/1RUnla4ZupWchbtdYR2zpXsLmpwsIP4EcdBDgSlElc2c/edit?usp=sharing)
 - [기능 명세서](https://docs.google.com/spreadsheets/d/1-m6WyAHFTRWj1mGvhS1Ch1p63SdrCP-HQU1jCxfD_Kg/edit?usp=sharing)
 - [화면 흐름도](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/%ED%99%94%EB%A9%B4-%ED%9D%90%EB%A6%84%EB%8F%84)
 - [발표자료]()
