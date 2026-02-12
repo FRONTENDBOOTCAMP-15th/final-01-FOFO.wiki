@@ -152,7 +152,7 @@ cat2@market.com
             <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9002%E2%80%9009%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC">9</a></td>
             <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9002%E2%80%9010%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC">10</a></td>
             <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9002%E2%80%9011%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC">11</a></td>
-            <td align="center">12</td>
+            <td align="center"><a href="https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/26%E2%80%9002%E2%80%9012%E2%80%90%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%9B%8C%ED%81%AC">12</a></td>
             <td align="center">13</td>
             <td align="center">14</td>
           </tr>
