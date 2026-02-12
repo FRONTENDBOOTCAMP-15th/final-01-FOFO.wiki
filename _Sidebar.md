@@ -6,7 +6,7 @@
 
 - [요구사항 정의서]()
 
-- [기능 명세서]()
+- [기능 명세서](https://docs.google.com/spreadsheets/d/1-m6WyAHFTRWj1mGvhS1Ch1p63SdrCP-HQU1jCxfD_Kg/edit?usp=sharing)
 
 - [발표자료]()
 
