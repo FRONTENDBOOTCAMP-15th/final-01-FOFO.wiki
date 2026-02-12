@@ -1,19 +1,16 @@
 # [Home](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki)
 
 
-## 프로젝트 정보
+## 📌 프로젝트 정보
 - [배포 주소](https://fofo-forfour.vercel.app/)
-
 - [요구사항 정의서]()
-
 - [기능 명세서](https://docs.google.com/spreadsheets/d/1-m6WyAHFTRWj1mGvhS1Ch1p63SdrCP-HQU1jCxfD_Kg/edit?usp=sharing)
-
 - [발표자료]()
 
 
 
 
-## 개발환경 및 협업환경
+## 🛠️ 개발환경 및 협업환경
 
 - [커밋 컨벤션](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/git-commit-%EA%B7%9C%EC%B9%99)  
 - [브랜치 컨벤션](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A8%EB%B2%A4%EC%85%98) 
@@ -21,7 +18,7 @@
 - [폴더 구조]()  
 
 
-## 회의록
+## 📋회의록
 
 <details>
 <summary>데일리 스크럼</summary>
