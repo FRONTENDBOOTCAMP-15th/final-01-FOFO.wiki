@@ -5,6 +5,7 @@
 - [배포 주소](https://fofo-forfour.vercel.app/)
 - [요구사항 정의서]()
 - [기능 명세서](https://docs.google.com/spreadsheets/d/1-m6WyAHFTRWj1mGvhS1Ch1p63SdrCP-HQU1jCxfD_Kg/edit?usp=sharing)
+- [화면 흐름도](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/%ED%99%94%EB%A9%B4-%ED%9D%90%EB%A6%84%EB%8F%84)
 - [발표자료]()
 
 
@@ -12,6 +13,7 @@
 
 ## 🛠️ 개발환경 및 협업환경
 
+- [팀 노션](https://www.notion.so/1-2e873873401a80d39c53f6cf9dda7e3f)
 - [커밋 컨벤션](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/git-commit-%EA%B7%9C%EC%B9%99)  
 - [브랜치 컨벤션](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%BB%A8%EB%B2%A4%EC%85%98) 
 - [코드 컨벤션](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
