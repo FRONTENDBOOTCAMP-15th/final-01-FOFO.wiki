@@ -8,7 +8,12 @@
 - [화면 흐름도](https://github.com/FRONTENDBOOTCAMP-15th/final-01-FOFO/wiki/%ED%99%94%EB%A9%B4-%ED%9D%90%EB%A6%84%EB%8F%84)
 - [발표자료]()
 
-
+## 👤 테스트 정보
+```
+사용자 아이디1: sujin@fofo.com
+사용자 아이디2: cat2@market.com
+비밀번호: 11111111
+```
 
 
 ## 🛠️ 개발환경 및 협업환경
