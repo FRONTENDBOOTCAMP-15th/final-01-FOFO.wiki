@@ -14,7 +14,7 @@
 sujin@fofo.com
 ```
 ```
-사용자 아이디2: cat2@market.com
+cat2@market.com
 ```
 - 통합 비밀번호
 ```
